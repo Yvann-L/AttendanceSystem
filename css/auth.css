@@ -1,0 +1,194 @@
+/* =========================================
+   LOGIN & SIGN UP PAGE LAYOUT
+   ========================================= */
+.auth {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+}
+
+/* Left Hero Panel */
+.hero {
+  position: relative;
+  overflow: hidden;
+  color: #ffffff;
+  padding: 56px 64px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background:
+    radial-gradient(900px 500px at 10% -10%, #1B4B7A 0%, transparent 60%),
+    linear-gradient(160deg, var(--navy) 0%, var(--navy-2) 60%, #0E4F55 120%);
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.hero::before {
+  width: 520px;
+  height: 520px;
+  right: -180px;
+  bottom: -200px;
+}
+
+.hero::after {
+  width: 340px;
+  height: 340px;
+  right: -90px;
+  bottom: -110px;
+  background: rgba(20, 184, 166, 0.12);
+}
+
+.hero h2 {
+  font-size: 38px;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  max-width: 460px;
+  position: relative;
+}
+
+.hero h2 span {
+  color: #5EEAD4;
+}
+
+.hero p.lead {
+  margin-top: 14px;
+  color: #CBD9EA;
+  font-size: 16px;
+  line-height: 1.55;
+  max-width: 440px;
+  position: relative;
+}
+
+.points {
+  list-style: none;
+  padding: 0;
+  margin: 28px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+}
+
+.points li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #E2ECF7;
+}
+
+.points .chip {
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: rgba(94, 234, 212, 0.16);
+  color: #5EEAD4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero small {
+  color: #9FB4CC;
+  font-size: 13px;
+  position: relative;
+}
+
+/* Right Form Panel */
+.pane {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  background: #fff;
+}
+
+.form-wrap {
+  width: 100%;
+  max-width: 400px;
+}
+
+.form-wrap h1 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.sub {
+  color: var(--muted);
+  font-size: 15px;
+  margin: 8px 0 24px;
+}
+
+/* Input Fields with Icons & Password Peek Button */
+.field {
+  position: relative;
+}
+
+.field .i {
+  position: absolute;
+  left: 13px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #64748B;
+  pointer-events: none;
+}
+
+.field input {
+  padding-left: 42px;
+}
+
+.field.has-peek input {
+  padding-right: 46px;
+}
+
+.peek {
+  position: absolute;
+  right: 4px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border: 0;
+  background: none;
+  color: #64748B;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.peek:hover {
+  background: #F1F5F9;
+}
+
+.peek .i {
+  position: static;
+  transform: none;
+}
+
+.switch {
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* Responsive Auth Layout */
+@media (max-width: 980px) {
+  .auth {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    display: none;
+  }
+}
